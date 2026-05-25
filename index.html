@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaithanya - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Nav -->
+  <nav class="nav" id="mainNav">
+    <a href="#home" class="nav-logo">C/</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certs">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="https://github.com/Chaithanya-12" target="_blank" class="nav-github" aria-label="GitHub">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.031 1.531 1.031.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.7236-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.7288.482A10.02 10.02 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+      </svg>
+    </a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mm-link">About</a></li>
+      <li><a href="#skills" class="mm-link">Skills</a></li>
+      <li><a href="#experience" class="mm-link">Experience</a></li>
+      <li><a href="#projects" class="mm-link">Projects</a></li>
+      <li><a href="#certs" class="mm-link">Certifications</a></li>
+      <li><a href="#contact" class="mm-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        Open to opportunities · 2026
+      </div>
+      <h1 class="hero-name">
+        <span class="line">Chaithanya</span>
+      </h1>
+      <p class="hero-title">
+        <em>Full-Stack &amp; Android Developer</em>
+      </p>
+      <p class="hero-sub">
+        Information Science Engineer building responsive web apps, Android apps with GenAI, and accessible digital
+        experiences.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects ↓</a>
+        <a href="Chaithanya_Resume.pdf" download class="btn-resume">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Resume
+        </a>
+        <a href="https://github.com/Chaithanya-12" target="_blank" class="btn-ghost">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"
+            style="vertical-align:-2px;margin-right:6px">
+            <path
+              d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.031 1.531 1.031.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+          </svg>
+          GitHub ↗
+        </a>
+        <a href="mailto:chaithanyakunjal752005@gmail.com" class="btn-ghost">Get in touch ↗</a>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll ↓</div>
+    <div class="hero-stat-bar">
+      <div class="stat"><span class="stat-num">8.72</span><span class="stat-label">CGPA / 10</span></div>
+      <div class="stat-sep">—</div>
+      <div class="stat"><span class="stat-num">2</span><span class="stat-label">Internships</span></div>
+      <div class="stat-sep">—</div>
+      <div class="stat"><span class="stat-num">7+</span><span class="stat-label">Certifications</span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="section-label">01 — About</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>A developer who cares about <em>craft</em></h2>
+        <p>
+          I’m a final-year Bachelor of Engineering student in Information Science and Engineering at A J Institute of
+          Engineering & Technology, Mangalore with a CGPA of 8.6/10, passionate about software development,
+          problem-solving, and building user-focused applications. Over the past few months, I completed two industry
+          internships - one in React-based web development at Rosette Smart Life and another in Android App Development
+          using Generative AI through VTU/MindMatrix, where I gained hands-on experience in frontend development, API
+          integration, Firebase, UI/UX, and cloud-based technologies.</p>
+        <p>
+          I enjoy bridging clean, responsive user interfaces with real functionality using technologies like React.js,
+          Firebase, Web Speech API, cloud platforms, and live data integration. I’m especially interested in solving
+          real-world problems through technology, particularly in healthcare accessibility, user safety, and smart
+          digital solutions, as reflected in projects like MedAssist and the Beach Suitability App.
+        </p>
+        <div class="about-langs">
+          <span>English</span><span>Hindi</span><span>Kannada</span><span>Marati</span>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="card-inner">
+          <div class="card-line"><span class="mono">Degree</span><span>BE · Information Science</span></div>
+          <div class="card-line"><span class="mono">Uni</span><span>AJ Institute, Mangalore</span></div>
+          <div class="card-line"><span class="mono">Year</span><span>2026</span></div>
+          <div class="card-line"><span class="mono">CGPA</span><span>8.72 / 10</span></div>
+          <div class="card-line"><span class="mono">PUC</span><span>87.5% · Viveka PU, Udupi</span></div>
+          <div class="card-line"><span class="mono">10th</span><span>92.32% · VKR Acharya HS</span></div>
+          <div class="card-line"><span class="mono">Location</span><span>Karnataka, India</span></div>
+        </div>
+        <div class="card-social">
+          <a href="https://github.com/Chaithanya-12" target="_blank" class="card-social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.031 1.531 1.031.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.7236-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.7288.482A10.02 10.02 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+            </svg>
+            github.com/Chaithanya-12
+          </a>
+          <a href="https://www.linkedin.com/in/chaithanya-k-59a81a2a6/" target="_blank" class="card-social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+            linkedin.com/in/chaithanya-k-59a81a2a6
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section-full skills" id="skills">
+    <div class="section-inner">
+      <div class="section-label">02 — Skills</div>
+      <h2>Technical <em>Toolkit</em></h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="sg-icon">⌨</span> Languages
+          </div>
+          <div class="skill-tags">
+            <span>C</span><span>C++</span><span>Java</span><span>Python</span><span>SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="sg-icon">🌐</span> Web / Frontend
+          </div>
+          <div class="skill-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Responsive
+              Design</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="sg-icon">📱</span> Mobile
+          </div>
+          <div class="skill-tags">
+            <span>Kotlin</span><span>Jetpack Compose</span><span>Android Studio</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="sg-icon">☁</span> Cloud & Backend
+          </div>
+          <div class="skill-tags">
+            <span>GCP</span><span>Firebase</span><span>REST API</span><span>Google AI Studio</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="sg-icon">🛠</span> Tools
+          </div>
+          <div class="skill-tags">
+            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Google Cloud Labs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="sg-icon">✦</span> Practices
+          </div>
+          <div class="skill-tags">
+            <span>Debugging</span><span>UI/UX Design</span><span>Prototyping</span><span>GenAI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section experience" id="experience">
+    <div class="section-label">03 — Experience</div>
+    <h2>Internship <em>Experience</em></h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="tl-header">
+            <div>
+              <div class="tl-date">Jan 2026 – May 2026 · 3 months</div>
+              <h3>Software (Web) Developer Intern</h3>
+              <div class="tl-company">Rosette Smart Life</div>
+            </div>
+            <div class="tl-badge">Web Dev</div>
+          </div>
+          <ul>
+            <li>Built responsive, component-based UIs with HTML, CSS, JavaScript, and React.js</li>
+            <li>Integrated REST APIs to fetch and display real-time data between frontend and backend</li>
+            <li>Contributed to debugging, UI refinement, and collaborative agile-style workflows</li>
+          </ul>
+          <div class="tl-tags">
+            <span>React.js</span><span>REST API</span><span>HTML/CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="tl-header">
+            <div>
+              <div class="tl-date">Feb 2026 – May 2026 · 3.5 months</div>
+              <h3>Android App Dev using GenAI Intern</h3>
+              <div class="tl-company">MindMatrix / VTU Internship Portal</div>
+            </div>
+            <div class="tl-badge tl-badge-teal">Android</div>
+          </div>
+          <ul>
+            <li>Developed Android apps using Kotlin and Jetpack Compose with modern UI patterns</li>
+            <li>Explored Google AI Studio, Google Cloud Labs, and Firebase for GenAI-powered features</li>
+            <li>Practiced full development cycle: UI/UX prototyping, feature building, testing, and iteration</li>
+          </ul>
+          <div class="tl-tags">
+            <span>Kotlin</span><span>Jetpack Compose</span><span>Firebase</span><span>GenAI</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section projects" id="projects">
+    <div class="section-label">04 — Projects</div>
+    <h2>Selected <em>Projects</em></h2>
+    <p class="section-sub">Academic and personal builds — click GitHub to explore the source code.</p>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-card-top">
+          <div class="project-num">01</div>
+          <div class="project-links">
+            <a href="https://github.com/Chaithanya-12/MedAssistP" target="_blank" class="proj-link proj-link-gh"
+              title="View GitHub Profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.031 1.531 1.031.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.7236-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.7288.482A10.02 10.02 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <h3>MedAssist</h3>
+        <p class="project-subtitle">Multilingual Health Support System</p>
+        <p class="project-desc">
+          A healthcare support system for prescription management and medicine reminders. Features speech-to-text input,
+          emoji-based reminders, and SMS alerts designed with rural accessibility in mind.
+        </p>
+        <div class="project-stack">
+          <span>React</span><span>GCP</span><span>Web Speech API</span><span>Firebase</span>
+        </div>
+        <div class="project-highlights">
+          <div><span class="ph-dot">✦</span> Speech-to-text input &amp; multilingual support</div>
+          <div><span class="ph-dot">✦</span> SMS alerts for low-connectivity rural users</div>
+          <div><span class="ph-dot">✦</span> Accessibility-first, privacy-conscious design</div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-card-top">
+          <div class="project-num">02</div>
+          <div class="project-links">
+            <a href="https://github.com/Chaithanya-12/Beach-Suitability-App" target="_blank"
+              class="proj-link proj-link-gh" title="View on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.031 1.531 1.031.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.7236-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.7288.482A10.02 10.02 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <h3>Beach Suitability App</h3>
+        <p class="project-subtitle">Mobile Safety Assessment Tool</p>
+        <p class="project-desc">
+          An Android app rating Indian beaches for recreational suitability using live INCOIS API data. Color-coded
+          safety indicators make real-time wave height and water quality data immediately understandable.
+        </p>
+        <div class="project-stack">
+          <span>Kotlin</span><span>Jetpack Compose</span><span>INCOIS API</span><span>Android</span>
+        </div>
+        <div class="project-highlights">
+          <div><span class="ph-dot">✦</span> Live wave height &amp; water quality data</div>
+          <div><span class="ph-dot">✦</span> Intuitive color-coded safety UI</div>
+          <div><span class="ph-dot">✦</span> Promotes safe coastal tourism in India</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- GitHub CTA -->
+    <div class="github-cta">
+      <a href="https://github.com/Chaithanya-12" target="_blank" class="github-cta-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.031 1.531 1.031.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.7236-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.7288.482A10.02 10.02 0 0 0 22 12.021C22 6.484 17.522 2 12 2z" />
+        </svg>
+        View all repositories on GitHub ↗
+      </a>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="section certs" id="certs">
+    <div class="section-label">05 — Certifications</div>
+    <h2>Credentials &amp; <em>Learning</em></h2>
+    <div class="certs-list">
+
+      <a class="cert-item"
+        href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_rA6Wi3pRz338otgMm_1754138613317_completion_certificate.pdf"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">Data Analytics Job Simulation</div>
+          <div class="cert-by">Deloitte Australia · Forage · Aug 2025</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item" href="https://courses.cognitiveclass.ai/certificates/b7b32020cfe64bd4b5b7713953f657c6"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">Python 101 for Data Science</div>
+          <div class="cert-by">Cognitive Class · Jul 2025</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item"
+        href="https://www.linkedin.com/learning/certificates/1b324b9a7cdf20ba55fcd44f51fa45d05fd845db7d78fb01dbeecfd923fbc397?trk=share_certificate"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">What is Generative AI?</div>
+          <div class="cert-by">LinkedIn Learning · Jul 2025</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item" href="https://www.freecodecamp.org/certification/Chaithanya_/responsive-web-design"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">Responsive Web Design</div>
+          <div class="cert-by">freeCodeCamp · Aug 2024</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item" href="https://drive.google.com/file/d/1LZMsbILH_nE_20yAq7E3C8cPSkNAUK2j/view"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">JavaScript Certification</div>
+          <div class="cert-by">Infosys Springboard · Jul 2024</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item"
+        href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy8yNzY2NmM3MDBlYTNlN2NjL0VTaVlWOXhDMHJ0RWhKWjkzWmwyMXdNQjdUa2IwZjRxR1NjZGNtQzJvRktkTWc&cid=27666C700EA3E7CC&id=27666C700EA3E7CC%21sdc579828d24244bb84967ddd9976d703&parId=27666C700EA3E7CC%21sea8cc6beffdb43d7976fbc7da445c639&o=OneUp"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">UI/UX for Beginners</div>
+          <div class="cert-by">Great Learning · May 2024</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item" href="https://drive.google.com/file/d/1btM3ZWmH_GSpYmD3GMASb9_nyfjKyJhM/view"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">Time Management</div>
+          <div class="cert-by">Infosys Springboard · Feb 2024</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item" href="https://courses.cognitiveclass.ai/certificates/03b7cb0f7a3747dea775bcce449bc067"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">SQL and Relational Databases 101</div>
+          <div class="cert-by">Cognitive Class · Sep 2025</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item" href="https://drive.google.com/file/d/1lUczxyEs_eb3ftZEGIWVL9Ew6QHZCOEJ/view"
+        target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">Cybersecurity</div>
+          <div class="cert-by">Centre of Excellence for Cybersecurity - Karnataka (CySecK) · Oct 2025</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+      <a class="cert-item" href="https://www.hackerrank.com/certificates/iframe/5662bf25efcc" target="_blank">
+        <div class="cert-icon">⬡</div>
+        <div class="cert-body">
+          <div class="cert-name">SQL (basic) </div>
+          <div class="cert-by">HackerRank · Sep 2025</div>
+        </div>
+        <div class="cert-arrow">↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section-full contact" id="contact">
+    <div class="section-inner">
+      <div class="section-label">06 — Contact</div>
+      <div class="contact-inner">
+        <h2>Let's build something <em>together</em></h2>
+        <p>I'm actively seeking entry-level software, web, and Android development roles. If you have an opportunity or
+          just want to say hello, reach out.</p>
+        <div class="contact-links">
+          <a href="mailto:chaithanyakunjal752005@gmail.com" class="contact-link">
+            <span class="contact-label">Email</span>
+            <span class="contact-val">chaithanyakunjal752005@gmail.com ↗</span>
+          </a>
+          <a href="https://www.linkedin.com/in/chaithanya-k-59a81a2a6/" target="_blank" class="contact-link">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-val">linkedin.com/in/chaithanya-k-59a81a2a6 ↗</span>
+          </a>
+          <a href="https://github.com/Chaithanya-12" target="_blank" class="contact-link">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-val">github.com/Chaithanya-12 ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <span class="footer-logo">C/</span>
+    <span>© 2026 Chaithanya · Karnataka, India</span>
+    <span>Built with HTML · CSS · JS</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
